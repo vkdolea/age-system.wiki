@@ -1,4 +1,4 @@
-## [Use Conviction](https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conviction)
+### [Use Conviction](https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conviction)
 ### [Use Toughness](https://github.com/vkdolea/age-system/wiki/Use-Toughness)
 ### [Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor)
 ### [Use Fatigue](https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Fatigue)
