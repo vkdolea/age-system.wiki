@@ -1,0 +1,1 @@
+If your game uses Power Points (aka Mana, Kana, Magic Points...), tick this option!
