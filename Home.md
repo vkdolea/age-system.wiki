@@ -6,4 +6,8 @@ AGE System is developed by [Green Ronin](https://greenronin.com) and is the mech
 I am not affiliated in any way to Green Ronin. This is an independent development.  
 
 # Navigation
-Look at the sidebar, pick the topic you are interested and start reading. Looking at [Rolling Dice](https://github.com/vkdolea/age-system/wiki/Rolling-Dice) is strongly recommended, as some useful key shortcuts are detailed.
+Look at the sidebar, pick the topic you are interested and start reading!  
+
+If your are just starting to set the world game, review all possible [System Settings](https://github.com/vkdolea/age-system/wiki/System-Settings) to prepare your best configuration.  
+
+If you are a player or a starting GM, consider looking at [Rolling Dice](https://github.com/vkdolea/age-system/wiki/Rolling-Dice), as some useful key shortcuts are detailed.
