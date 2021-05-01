@@ -1,1 +1,0 @@
-Fatigue is an optional rule from Modern AGE and a core rule on Blue Rose. Enable this option if Fatigue is required in your game.
