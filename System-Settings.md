@@ -1,10 +1,10 @@
 To cover all AGE System possibilities, a handful of systems settings had to be be created. Each section has explations on how to use them.
 
-1. [Use Conviction](https://github.com/vkdolea/age-system/wiki/Use-Conviction)\
-2. [Use Toughness](https://github.com/vkdolea/age-system/wiki/Use-Toughness)\
-3. [Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor)\
-4. [Use Fatigue](https://github.com/vkdolea/age-system/wiki/Use-Fatigue)\
-5. [Use Conditions](https://github.com/vkdolea/age-system/wiki/Use-Conditions)\
+1. [Use Conviction](https://github.com/vkdolea/age-system/wiki/Use-Conviction)
+2. [Use Toughness](https://github.com/vkdolea/age-system/wiki/Use-Toughness)
+3. [Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor)
+4. [Use Fatigue](https://github.com/vkdolea/age-system/wiki/Use-Fatigue)
+5. [Use Conditions](https://github.com/vkdolea/age-system/wiki/Use-Conditions)
 6. [Use Popwer POints]
 7. [Select Primeary Abilities]
 8. [Select Game Mode]
