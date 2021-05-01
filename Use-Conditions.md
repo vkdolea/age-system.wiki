@@ -1,2 +1,0 @@
-Conditons debuted on *The Expanse* and affects the character in different ways. Enable this setting if you intend to use Conditions in your game.
-The effect of most Conditions will not apply automatically to the character, except for the the Movement imparing conditions.
