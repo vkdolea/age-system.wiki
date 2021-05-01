@@ -1,4 +1,3 @@
-# System Settings
 To cover all AGE System possibilities, a handful of systems settings had to be be created. Each section has explations on how to use them.
 
 [Use Conviction](https://github.com/vkdolea/age-system/wiki/Use-Conviction)\
