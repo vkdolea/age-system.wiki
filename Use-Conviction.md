@@ -1,1 +1,0 @@
-Enable this option to use Conviction rules, as seen on Modern AGE and Blue Rose.
