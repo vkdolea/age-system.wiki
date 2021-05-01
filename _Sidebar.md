@@ -18,7 +18,5 @@
 14. [Ancestry Options](https://github.com/vkdolea/age-system/wiki/Ancestry-Options)
 15. [Use Complication or Churn](https://github.com/vkdolea/age-system/wiki/Use-Complication)
 16. [Use Serendipity](https://github.com/vkdolea/age-system/wiki/Use-Serendipity)
-15. [Use Complication or Churn]
-16. [User Serendipity]
-17. [Select Compendium with Focus]
-18. [Dice so Nice coloset for Stunt Die]
+17. [Select Compendium with Focus](https://github.com/vkdolea/age-system/wiki/Select-Compendium-with-Focus)
+18. [Dice so Nice coloset for Stunt Die](https://github.com/vkdolea/age-system/wiki/Dice-so-Nice-colorset-for-Stunt-Die)
