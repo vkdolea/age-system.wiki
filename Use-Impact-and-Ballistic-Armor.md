@@ -1,1 +1,0 @@
-Most of AGE Systems use a single Armor Rating against all sources of damage, however Modern AGE introduces **Impact Armor** and **Ballistic Armor**. Enable this option if your game uses Impact and Ballistic armor.
