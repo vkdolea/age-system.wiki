@@ -1,0 +1,2 @@
+Games like The Expanse and Modern AGE user Toughness as an extra measure to soak up Damage. If that is the case, enable this option.  
+In the future, when applying damege is implemented in the system, System Settings [Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor) and [Select Game Mode](https://github.com/vkdolea/age-system/wiki/Select-Game-Mode) will also affect how Toughness will protect a character against different damage sources.
