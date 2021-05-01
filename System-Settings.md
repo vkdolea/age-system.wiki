@@ -1,22 +1,20 @@
 To cover all AGE System possibilities, a handful of systems settings had to be be created. Each section has explations on how to use them.
 
-[Use Conviction](https://github.com/vkdolea/age-system/wiki/Use-Conviction)\
-[Use Toughness](https://github.com/vkdolea/age-system/wiki/Use-Toughness)\
-[Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor)\
-[Use Fatigue](https://github.com/vkdolea/age-system/wiki/Use-Fatigue)\
-[Use Conditions](https://github.com/vkdolea/age-system/wiki/Use-Conditions)\
-[Use POpwer POints]
-[Select Primeary Abilities]
-[Select Game Mode]
-[Selecth Health Tacker]
-[Wealth System in Use]
-[Ability Settings]
-Select client side color scheme]
-[Occupation Option]
-[Ancestry Options]
-[Use Complication or Churn]
-[User Serendipity]
-[Select Compendium with Focus]
-[Dice so Nice coloset for Stunt Die]
-
-
+1. [Use Conviction](https://github.com/vkdolea/age-system/wiki/Use-Conviction)\
+2. [Use Toughness](https://github.com/vkdolea/age-system/wiki/Use-Toughness)\
+3. [Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor)\
+4. [Use Fatigue](https://github.com/vkdolea/age-system/wiki/Use-Fatigue)\
+5. [Use Conditions](https://github.com/vkdolea/age-system/wiki/Use-Conditions)\
+6. [Use Popwer POints]
+7. [Select Primeary Abilities]
+8. [Select Game Mode]
+9. [Selecth Health Tacker]
+10. [Wealth System in Use]
+11. [Ability Settings]
+12. Select client side color scheme]
+13. [Occupation Option]
+14. [Ancestry Options]
+15. [Use Complication or Churn]
+16. [User Serendipity]
+17. [Select Compendium with Focus]
+18. [Dice so Nice coloset for Stunt Die]
