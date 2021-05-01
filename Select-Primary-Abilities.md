@@ -1,0 +1,1 @@
+Some AGE System games require characters to track which Abilities are Primary and which ones are Secondary. By enabling this setting, a second check box will appear in front of each Abilities in the character sheet. Use this extra checkbox to mark Primary abilities according to the ruleset in use.
