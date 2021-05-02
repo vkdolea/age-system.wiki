@@ -21,4 +21,5 @@
 > [Select Compendium with Focus](https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Compendium-with-Focus)  
 > [Dice so Nice coloset for Stunt Die](https://github.com/vkdolea/age-system/wiki/System-Settings#dice-so-nice-coloset-for-stunt-die)  
 
-[Release Notes](https://github.com/vkdolea/age-system/wiki/Release-Notes)
+[Release Notes](https://github.com/vkdolea/age-system/wiki/Release-Notes)  
+[Credits](https://github.com/vkdolea/age-system/wiki/Credits)
