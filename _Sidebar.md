@@ -6,24 +6,26 @@
 <details>
 <summary><a href="https://github.com/vkdolea/age-system/wiki/System-Settings">System Settings</a>  </summary>
 <blockquote>
-<p><a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conviction">UseConviction</a>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Toughness">Use Toughness</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Impact-and-Ballistic-Armor">Use Impact and Ballistic Armor</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Fatigue">Use Fatigue</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conditions">Use Conditions</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Power-Points">Use Power Points</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Primary-Abilities">Select Primary Abilities</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Game-Mode">Select Game Mode</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Health-Tracker">Select Health Tracker</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Wealth-System-in-Use">Wealth System in Use</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Ability-Settings">Ability Settings</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#select-client-side-color-scheme">Select client side color scheme</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Occupation-Options">Occupation Options</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Ancestry-Options">Ancestry Options</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Complication-or-Churn">Use Complication or Churn</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Serendipity">Use Serendipity</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Compendium-with-Focus">Select Compendium with Focus</a>  <br>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#dice-so-nice-coloset-for-stunt-die">Dice so Nice colorset for Stunt Die</a> <br></p>
+<p>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conviction">UseConviction</a>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Toughness">Use Toughness</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Impact-and-Ballistic-Armor">Use Impact and Ballistic Armor</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Fatigue">Use Fatigue</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conditions">Use Conditions</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Power-Points">Use Power Points</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Primary-Abilities">Select Primary Abilities</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Game-Mode">Select Game Mode</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Health-Tracker">Select Health Tracker</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Wealth-System-in-Use">Wealth System in Use</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Ability-Settings">Ability Settings</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#select-client-side-color-scheme">Select client side color scheme</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Occupation-Options">Occupation Options</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Ancestry-Options">Ancestry Options</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Complication-or-Churn">Use Complication or Churn</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Serendipity">Use Serendipity</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Compendium-with-Focus">Select Compendium with Focus</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#dice-so-nice-coloset-for-stunt-die">Dice so Nice colorset for Stunt Die</a><br>
+</p>
 </blockquote>
 </details>
 <p><a href="https://github.com/vkdolea/age-system/wiki/Release-Notes">Release Notes</a><br>
