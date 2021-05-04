@@ -1,4 +1,3 @@
-<blockquote>
 <p>
 <a href="https://github.com/vkdolea/age-system/wiki/Home">Home</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Rolling-Dice">Rolling Dice</a><br>
@@ -29,4 +28,3 @@
 </details>
 <p><a href="https://github.com/vkdolea/age-system/wiki/Release-Notes">Release Notes</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Credits">Credits</a></p>
-</blockquote>
