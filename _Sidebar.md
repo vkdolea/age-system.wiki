@@ -7,7 +7,7 @@
 <summary><a href="https://github.com/vkdolea/age-system/wiki/System-Settings">System Settings</a>  </summary>
 <blockquote>
 <p>
-<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conviction">UseConviction</a>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conviction">Use Conviction</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Toughness">Use Toughness</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Impact-and-Ballistic-Armor">Use Impact and Ballistic Armor</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Fatigue">Use Fatigue</a><br>
