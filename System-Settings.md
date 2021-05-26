@@ -8,8 +8,7 @@ Most of AGE Systems use a single Armor Rating against all sources of damage, how
 ## Use Fatigue
 Fatigue is an optional rule from Modern AGE and a core rule on Blue Rose. Enable this option if Fatigue is required in your game.  
 ## Use Conditions
-Conditons debuted on *The Expanse* and affects the character in different ways. Enable this setting if you intend to use Conditions in your game.
-The effect of most Conditions will not apply automatically to the character, except for the the Movement imparing conditions.
+Conditons debuted on *The Expanse* and affects the character in different ways. Until version 0.6.5, you can set Use Conditions on and off. Starting on version 0.7.0, it will be "always on". Hover Condition name and check tooltips for more information.
 ## Use Power Points
 If your game uses Power Points (aka Mana, Kana, Magic Points...), tick this option!
 ## Select Primary Abilities
