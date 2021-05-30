@@ -29,5 +29,6 @@
 </p>
 </blockquote>
 </details>
+<a href="https://github.com/vkdolea/age-system/wiki/Keys-for-Active-Effects">Active Effects</a><br>
 <p><a href="https://github.com/vkdolea/age-system/wiki/Release-Notes">Release Notes</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Credits">Credits</a></p>
