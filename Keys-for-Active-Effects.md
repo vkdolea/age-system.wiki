@@ -1,4 +1,4 @@
-Here is a (non-extensive) list of the most likely keys to be used for active effects. Enjoy!
+Here is a (non-extensive) list of the most likely keys to be used for active effects - use them to create your custom effects. Enjoy!
 
 ```js
 {"All Tests": "data.testMod"}  
