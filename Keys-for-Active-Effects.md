@@ -1,29 +1,31 @@
 Here is a (non-extensive) list of the most likely keys to be used for active effects. Enjoy!
 
-{All Tests: "data.testMod"}  
-{All Attacks, mask: "data.attackMod"}  
-{All Damage Rolls, mask: "data.dmgMod"}  
-{Accuracy, mask: "data.abilities.acc.total"}  
-{Communication, mask: "data.abilities.comm.total"}  
-{Constitution, mask:"data.abilities.cons.total"}  
-{Cunning, mask: "data.abilities.cunn.total"}  
-{Dexterity, mask: "data.abilities.dex.total"}  
-{Fighting, mask: "data.abilities.fight.total"}  
-{Inteligence, mask: "data.abilities.int.total"}  
-{Magic, mask: "data.abilities.magic.total"}  
-{label: Perception, mask: "data.abilities.per.total"}  
-{label: Strength, mask: "data.abilities.str.total"}  
-{Willpower, mask: "data.abilities.total"}  
-{Defense, mask: "data.defense.total"}  
-{Armor Rating / Impact Armor, mask: "data.armor.impact"}  
-{Ballistic Armor, mask: "data.armor.ballistic"}  
-{Defend Maneuver Bonus, mask: "data.defend.total"}  
-{Guard Up Maneuver Bonus, mask: "data.guardUp.total"}  
-{All Out Attack Damage Bonus, mask: "data.allOutAttack.total"}  
-{Maximum Health/Fortune, mask: "data.health.max"}  
-{Maximum Conviction, mask: "data.conviction.max"}  
-{Maximum Power/Spell Points, mask: "data.powerPoints.max"}  
-{Aim Maneuver Bonus, mask: "data.aim.total"}  
-{Armor Penalty, mask: "data.armor.penalty"}  
-{Speed, mask: "data.speed.total"}  
-{Toughness, mask: "data.armor.toughness.total"}  
+```js
+{"All Tests": "data.testMod"}  
+{"All Attacks": "data.attackMod"}  
+{"All Damage Rolls": "data.dmgMod"}  
+{"Accuracy": "data.abilities.acc.total"}  
+{"Communication": "data.abilities.comm.total"}  
+{"Constitution":"data.abilities.cons.total"}  
+{"Cunning": "data.abilities.cunn.total"}  
+{"Dexterity": "data.abilities.dex.total"}  
+{"Fighting": "data.abilities.fight.total"}  
+{"Inteligence": "data.abilities.int.total"}  
+{"Magic": "data.abilities.magic.total"}  
+{"Perception": "data.abilities.per.total"}  
+{"Strength": "data.abilities.str.total"}  
+{"Willpower": "data.abilities.total"}  
+{"Defense": "data.defense.total"}  
+{"Armor Rating / Impact Armor": "data.armor.impact"}  
+{"Ballistic Armor": "data.armor.ballistic"}  
+{"Defend Maneuver Bonus": "data.defend.total"}  
+{"Guard Up Maneuver Bonus": "data.guardUp.total"}  
+{"All Out Attack Damage Bonus": "data.allOutAttack.total"}  
+{"Maximum Health/Fortune": "data.health.max"}  
+{"Maximum Conviction": "data.conviction.max"}  
+{"Maximum Power/Spell Points": "data.powerPoints.max"}  
+{"Aim Maneuver Bonus": "data.aim.total"}  
+{"Armor Penalty": "data.armor.penalty"}  
+{"Speed": "data.speed.total"}  
+{"Toughness": "data.armor.toughness.total"}  
+```
