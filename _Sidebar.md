@@ -1,6 +1,7 @@
 <p>
 <a href="https://github.com/vkdolea/age-system/wiki/Home">Home</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Rolling-Dice">Rolling Dice</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/Modifiers">Modifiers</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/AGE-Macros">Macros</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/AGE-Tracker">AGE Tracker</a><br>
 </p>
