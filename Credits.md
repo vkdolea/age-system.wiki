@@ -15,6 +15,10 @@ Icons were used from [game-icons.net](https://game-icons.net). These icons were 
 - [Processor](https://game-icons.net/1x1/lorc/processor.html) (Spaceship Features icon), by [Lorc](https://lorcblog.blogspot.com/).
 - [Cubes](https://game-icons.net/1x1/lorc/cubes.html) (Age Roller icon), by [Lorc](https://lorcblog.blogspot.com/).
 
+## Token Stats Icons
+- Counters by me!
+- All others: [Delapouite](https://delapouite.com/), [DarkZaitev](http://darkzaitzev.deviantart.com/), [Lorc](https://lorcblog.blogspot.com/), [Skoll](https://game-icons.net), from [game-icons.net](https://game-icons.net/).
+
 ## Localization
 - **French**: by Discord users *Imposator#8090* & *Abdanck#2003*.
 - **Brazilian Portuguese**: by Discord user *Leandro_Soares#9067*.
