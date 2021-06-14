@@ -15,7 +15,7 @@ Here is a (non-extensive) list of the most likely keys to be used for active eff
 |Magic|`data.abilities.magic.total`|
 |Perception|`data.abilities.per.total`|
 |Strength|`data.abilities.str.total`|
-|Willpower|`data.abilities.total`|
+|Willpower|`data.abilities.will.total`|
 |Defense|`data.defense.total`|
 |Armor Rating / Impact Armor|`data.armor.impact`|
 |Ballistic Armor|`data.armor.ballistic`|
