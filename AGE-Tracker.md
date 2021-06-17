@@ -8,4 +8,4 @@ On top of if, there is a bar used to drag the bar and reposition it wherever you
 Serendipity will solely track the face number of the 3 six-sided dices. Click + or - to increase or decrease the counter by 1. **Shift-click** will change counter by 6. **Ctrl-click** will shift counter by 3.
 
 ## Churn/Complication
-Click + or - to increase or decrease counter by 1. Clicking the left arrow will reset counter to 0. **Shift-click** will change counter by 0. **Ctrl-click** will shift counter by 5. When clicking each of the bigger circles, the Churn/Complication dice will be rolled privatelly to GM.
+Click + or - to increase or decrease counter by 1. Clicking the left arrow will reset counter to 0. **Shift-click** will change counter by 10. **Ctrl-click** will shift counter by 5. When clicking each of the bigger circles, the Churn/Complication dice will be rolled privatelly to GM.
