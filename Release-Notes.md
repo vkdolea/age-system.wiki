@@ -16,12 +16,13 @@ Here is the release history for the system, for those curious about it.
 - Rolls from chat were not using data form unlinked token, only from Actor.
 - Bug preventing Power Force to be taken into account when calculating total.
 - Fixed a bug which was preventing data migration from happening on newer releases.
-- Fixed a bug preventing Item mods from older version from showing up automatically on item sheets.## 0.7.3 [2021-06-08]
-### Fixed
-- Bug causing Dice so Nice animation to be played twice.
+- Fixed a bug preventing Item mods from older version from showing up automatically on item sheets.
 ## 0.7.4 [2021-06-08]
 ### Fixed
 - Chat message hardcoded when other players roll blind.
+## 0.7.3 [2021-06-08]
+### Fixed
+- Bug causing Dice so Nice animation to be played twice.
 ## 0.7.2 [2021-06-07]
 ### Added
 - By default, clicking on "Roll Damage" button on chat card will bring the damage options menu.
