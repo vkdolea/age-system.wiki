@@ -5,10 +5,11 @@ Rolls can be access by the actor (player character, spaceship, vehicle) sheet. O
 * Heart icon will roll healing.  
 
 A few **Key Pressed + Click** have some special functions in the system:  
-* **Shift + Click:** blind roll to GM (only GM can see).
+* **Shift + Click:** blind roll to GM (only GM can see). When sending an item card to chat (by clicking Item name on character sheet), this shortcut will make this one a self roll.
 * **CTRL + Click** *(damage rolls)*: adds +1D6 to the total.
 * **CTRL + ALT + Click** *(damage rolls)*: adds +2D6 to the total.
 * **ALT + Click**: add Roll Options.
+* **Left Click**: add Roll Options, including Damage/Healing rolls - it won't work for Focus.
 ## Focus Options
 * **Right Click** on Focus in the character sheet opens a context menu with options to roll it with another Ability, show on Chat, edit and delete.
 ## Age Roller
