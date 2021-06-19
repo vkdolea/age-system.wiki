@@ -40,3 +40,5 @@ Adds bonus to Focus matching the name, as long as the character has the given Fo
 Adds to attack rolls.
 ## All Test
 General bonus adding to all tests, except for attack/damage rolls.
+## Armor Strain
+Extra Power/Spell/Magic Points necessary to cast a spell when wearing the item bearing this mod.
