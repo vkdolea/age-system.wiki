@@ -1,3 +1,5 @@
+## Initiative Focus
+The text typed in this field will be considered the name of the Focus used to roll Initiative. The focus value will be summed to Dexterity to roll for initiative when a combat starts. The comparison is not case sensitive.
 ## Use Conviction
 Enable this option to use Conviction rules, as seen on Modern AGE and Blue Rose.
 ## Use Toughness
@@ -35,3 +37,5 @@ This is a *Modern AGE Companion* rule to create a Stunt Points pool for players 
 Select a compendium with Focus. All focuns inside this compendium will appear as suggestion to all players when filling in a Focus name inside an Item.
 ## Dice so Nice coloset for Stunt Die
 If the game worlds has the module *Dice so Nice* enabled, each player sill be able to select a dice preset to be that player's Stunt Die. It makes Stunts so Nice... Duh! This is a player-level setging.
+## Allow Observers to roll
+With this option enabled, players with the `Observer` permission for an Actor will be able to roll dice from this Actor's sheet.
