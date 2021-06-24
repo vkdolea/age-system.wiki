@@ -9,6 +9,7 @@
 <summary><a href="https://github.com/vkdolea/age-system/wiki/System-Settings">System Settings</a>  </summary>
 <blockquote>
 <p>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#initiative-focus">Initiative Focus</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Conviction">Use Conviction</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Toughness">Use Toughness</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Impact-and-Ballistic-Armor">Use Impact and Ballistic Armor</a><br>
@@ -27,6 +28,7 @@
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Serendipity">Use Serendipity</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Compendium-with-Focus">Select Compendium with Focus</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#dice-so-nice-coloset-for-stunt-die">Dice so Nice colorset for Stunt Die</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#allow-observers-to-roll">Observers to Roll</a><br>
 </p>
 </blockquote>
 </details>
