@@ -1,3 +1,7 @@
+## 0.7.13 [2021-08-26]
+### Fixed
+- Bug causing games without Weapon Group settings to always penalize damage and attack rolls.
+
 ## 0.7.12 [2021-08-26]
 ### Fixed
 - Bug prevent some item sheets from opening.
