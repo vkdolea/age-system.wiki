@@ -24,6 +24,7 @@
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#select-client-side-color-scheme">Select client side color scheme</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Occupation-Options">Occupation Options</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Ancestry-Options">Ancestry Options</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Weapon-Groups">Weapon Groups</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Complication-or-Churn">Use Complication or Churn</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Use-Serendipity">Use Serendipity</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/System-Settings#Select-Compendium-with-Focus">Select Compendium with Focus</a><br>
