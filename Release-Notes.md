@@ -1,5 +1,3 @@
-# Change Log  
-## [Change log](https://github.com/vkdolea/age-system/wiki/Release-Notes)
 ## 0.7.12 [2021-08-26]
 ### Fixed
 - Bug prevent some item sheets from opening.
