@@ -28,9 +28,9 @@ This adds a little customization on how characters sheets, Serendipity/Complicat
 ## Occupation Options
 Profession, occupation, class. Just pick the one that makes sense within the scenario. It only affects character sheet label
 ## Ancestry Options
-Ancestry, species, races, origin... Just select which definitions is the best flavor for the game setting. It will only affect the label in chacater sheets.
+Ancestry, species, races, origin... Just select which definitions is the best flavor for the game setting. It will only affect the label in character sheets.
 ## Weapon Groups  
-If your game uses Weapon Groups (Fantasy AGE, Dragon AGE, Blue Rose), fill in this field with the name of each Weapon Group and separate values using ; or leave this field totally empty if your game doesn't use Weapon Groups.
+If your game uses Weapon Groups (Fantasy AGE, Dragon AGE, Blue Rose), fill in this field with the name of each Weapon Group and separate values using ; or leave this field totally empty if your game doesn't use Weapon Groups. **Pro tip:** if a weapon has no Weapon Group assigned, characters will be able to use it without penalties.
 ## Use Complication or Churn
 Whenever your game worlds uses *Modern AGE Companion* Complication rules or the core Churn from *The Expanse*, select the appropriate option or none for a game without extra challenges. Look at [AGE Tracker](https://github.com/vkdolea/age-system/wiki/AGE-Tracker) for more information.
 ## Use Serendipity
