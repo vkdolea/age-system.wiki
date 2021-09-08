@@ -2,7 +2,7 @@
 
 ![AGE Track bar - located above hotbar](https://i.imgur.com/Cim0Tgb.png)  
 
-On top of if, there is a bar used to drag the bar and reposition it wherever you want. The new position will remain between sessions. Right-click dragging bar to return bar to original position.
+On top of if, there is a bar used to drag the block and reposition it wherever you want. The new position will remain between sessions. Right-click dragging bar to return bar to original position.
 
 ## Serendipity
 Serendipity will solely track the face number of the 3 six-sided dice. Click + or - to increase or decrease the counter by 1. **Shift-click** will change counter by 6. **Ctrl-click** will shift counter by 3.
