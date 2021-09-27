@@ -1,5 +1,5 @@
 ## Health System
-"Basic" uses Armor Rating and Health, "The Expanse" adds Toughness and Fortune, and "Modern AGE" uses different damage and armor types and vitality depending on mode selected. Just pick an option the fits your game, based on your book/setting.
+"Basic" uses Armor Rating and Health, "The Expanse" adds Toughness and Fortune, and "Modern AGE" uses different damage and armor types and vitality depending on mode selected. Just pick an option the fits your game, based on your book/setting. This settings combines the old settings "Use Toughness" and "Use Impact and Ballistic Armor".
 ## Initiative Focus
 The text typed in this field will be considered the name of the Focus used to roll Initiative. The focus value will be summed to Dexterity to roll for initiative when a combat starts. The comparison is not case sensitive.
 ## Use Conviction
