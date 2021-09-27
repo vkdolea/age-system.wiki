@@ -1,12 +1,14 @@
+## Health System
+"Basic" uses Armor Rating and Health, "The Expanse" adds Toughness and Fortune, and "Modern AGE" uses different damage and armor types and vitality depending on mode selected. Just pick an option the fits your game, based on your book/setting.
 ## Initiative Focus
 The text typed in this field will be considered the name of the Focus used to roll Initiative. The focus value will be summed to Dexterity to roll for initiative when a combat starts. The comparison is not case sensitive.
 ## Use Conviction
 Enable this option to use Conviction rules, as seen on Modern AGE and Blue Rose.
-## Use Toughness
-Games like The Expanse and Modern AGE user Toughness as an extra measure to soak up Damage. If that is the case, enable this option.  
-In the future, when applying damege is implemented in the system, System Settings [Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor) and [Select Game Mode](https://github.com/vkdolea/age-system/wiki/Select-Game-Mode) will also affect how Toughness will protect a character against different damage sources.
-## Use Impact and Ballistic Armor
-Most of AGE Systems use a single Armor Rating against all sources of damage, however Modern AGE introduces **Impact Armor** and **Ballistic Armor**. Enable this option if your game uses Impact and Ballistic armor.
+## ~~Use Toughness~~
+~~Games like The Expanse and Modern AGE user Toughness as an extra measure to soak up Damage. If that is the case, enable this option.  
+In the future, when applying damege is implemented in the system, System Settings [Use Impact and Ballistic Armor](https://github.com/vkdolea/age-system/wiki/Use-Impact-and-Ballistic-Armor) and [Select Game Mode](https://github.com/vkdolea/age-system/wiki/Select-Game-Mode) will also affect how Toughness will protect a character against different damage sources.~~
+## ~~Use Impact and Ballistic Armor~~
+~~Most of AGE Systems use a single Armor Rating against all sources of damage, however Modern AGE introduces **Impact Armor** and **Ballistic Armor**. Enable this option if your game uses Impact and Ballistic armor.~~
 ## Use Fatigue
 Fatigue is an optional rule from Modern AGE and a core rule on Blue Rose. Enable this option if Fatigue is required in your game.  
 ## Use Conditions
