@@ -1,3 +1,28 @@
+## 0.8.1 [2021-09-28]
+### Fixed
+- Item sheets not opening when Weapon Groups setting is in use.
+
+## 0.8.0 [2021-09-27]
+### Added
+- Damage chat card now have "Apply Damage" button to automate damage to all selected tokens.
+- When "Health Tracking" is selected as Modern AGE (or its variants) and "Game Mode" is set to "Pulp" or "Cinematic", all damages will be have 2 added.
+### Changed
+- "Use Toughness" and "Use Impact and Ballistic Armor" deprecated in favor of "Health System" setting. This simplication was necessary to enable damage automation.
+### Fixed
+- Focus bonus disappears if 2 or more items had a Focus bonus.
+- CSS styling issue preventing some icons from different modules from being displayed.
+- Changed styling of damage chat cards.
+
+## 0.7.16 [2021-08-29]
+### Fixed
+- Bug preventing Mod to Aim to be taken into accound when rolling.
+
+## 0.7.15 [2021-08-28]
+### Added
+- New chat card for weapon damage (in preparation for damage automation).
+### Fixed
+- Yet another bug causing some damages to be only half the value expected when using Weapon Groups.
+
 ## 0.7.14 [2021-08-27]
 ### Fixed
 - Bug causing Weapon Groups to apply to Focus, Ability rolls, etc.
