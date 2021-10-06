@@ -1,3 +1,19 @@
+## 0.8.6 [2021-10-05]
+### Fixed
+- Issue causing tokens created from player-owner characters to be created without health bar.
+- Income/Resources roll working again
+- Tests without declared Target Number will no longer return MISS for every roll.
+- French localization correction.
+
+## 0.8.5 [2021-10-04]
+### Fixed
+- Wrong text on Apply Damage window.
+- If armor was higher then damage taken, tokens were "healed" instead of just not taking damage.
+
+## 0.8.4 [2021-10-04]
+### Fixed
+- Button on Apply Damage dialog displaying wrong text.
+
 ## 0.8.3 [2021-10-03]
 ### Added
 - After using chat button to apply damage to tokens, a chat message with summary of all damage dealt will be sent privatelly to game master, for a quick review.
@@ -13,16 +29,18 @@
 ### Fixed
 - When applying damage, armor division (due to Piercing) is now rounded down.
 - Half damage from attacks with untrained weapon (from Weapon Groups) is now rounded down.
-- Armor values not showing up properly on block sheet when ballistic armore is used.## 0.8.1 [2021-09-28]
+- Armor values not showing up properly on block sheet when ballistic armore is used.
+
+## 0.8.1 [2021-09-28]
 ### Fixed
 - Item sheets not opening when Weapon Groups setting is in use.
 
 ## 0.8.0 [2021-09-27]
 ### Added
 - Damage chat card now have "Apply Damage" button to automate damage to all selected tokens.
-- When "Health Tracking" is selected as Modern AGE (or its variants) and "Game Mode" is set to "Pulp" or "Cinematic", all damage is increased by 2.
+- When "Health Tracking" is selected as Modern AGE (or its variants) and "Game Mode" is set to "Pulp" or "Cinematic", all damages will be have 2 added.
 ### Changed
-- "Use Toughness" and "Use Impact and Ballistic Armor" deprecated in favor of "Health System" setting. This simplification was necessary to enable damage automation.
+- "Use Toughness" and "Use Impact and Ballistic Armor" deprecated in favor of "Health System" setting. This simplication was necessary to enable damage automation.
 ### Fixed
 - Focus bonus disappears if 2 or more items had a Focus bonus.
 - CSS styling issue preventing some icons from different modules from being displayed.
