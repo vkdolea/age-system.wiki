@@ -28,3 +28,11 @@ Here is how a GM can customize Token Effects using this tool:
 * Effect Value is the numeric part of the modification.
 
 After all data entry, it is necessary to click "Save & Close", otherwise all the progress will be lost.
+
+Here is an example on how is the standard Token Effects on AGE System (unofficial) and how it can be after GM customizing it:
+
+Standard Token Effects pre-configured on AGE System (unofficial)  
+![standard token effects](https://imgur.com/TIXNu5d.png)
+
+Example of customized Token Effects with 5 entries (there is no limit on how long your list can be)  
+![customized token effects](https://imgur.com/rSKhmSe.png)
