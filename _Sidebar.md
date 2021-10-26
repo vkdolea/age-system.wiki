@@ -6,6 +6,7 @@
 <a href="https://github.com/vkdolea/age-system/wiki/AGE-Tracker">AGE Tracker</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Injury-bar">Injury Bar</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Apply-Damage">Auto Apply Damage</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/Conditions-Workshop">Conditions Workshop</a><br>
 </p>
 <details>
 <summary><a href="https://github.com/vkdolea/age-system/wiki/System-Settings">System Settings</a>  </summary>
