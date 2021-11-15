@@ -1,3 +1,44 @@
+## 0.8.14 [2021-11-14]
+### Fixed
+- Copying Effects from "The Expanse" resulted in no effect being copied.
+
+## 0.8.13 [2021-11-14]
+### Fixed
+- Damage Inputs on Apply Damage window were note responding correctly to all buttons or manual inputs.
+
+## 0.8.12 [2021-11-13]
+### Changed
+- When applying damage using context menu from roll chat card, the system will identify if damage type is valid before calling the Apply Damage application.
+
+## 0.8.11 [2021-11-13]
+### Added
+- Added context menu options on chats when right-clicking roll cards. Options added to Heal character and to Apply Damage to all selected tokens. This implementation will not be available if you are using Modern AGE (alternate damage: Injury). Note: you can also "heal" Organizations using this method, but damaging it is still not possible.
+
+## 0.8.10 [2021-11-10]
+### Fixed
+- Organization image will fit sheet space and it will keep proportion.
+- Organization abilities now show up properly in character sheet.
+- Combat Ratings now fit evenly in the sheet.
+
+## 0.8.9 [2021-11-10]
+### Added
+- Organization as Actor
+- Context menu (right-click) to access all Item types on both Character sheets (delete and edit options are only accessible that way)
+
+### Fixed
+- Some unauthorized items were able to be created on different Actor types (more than 1 focus with the same name, Spaceship Features could be created on Characters).
+- Fine tuning French translation.
+- Issue preventing from rolling Focus correctly when using context menu to add roll modifiers.
+
+## 0.8.8 [2021-10-30]
+### Added
+- Conditions Workshop, to create custom Conditions and Token Effect. Only GMs can access. To access Conditions Workshop, hover Age Roller icon and select the option in the right-hand side menu.
+
+### Fixed
+- Flavor incorrect on chat card when rolling Focus from stat block sheet.
+- Correct damage deduction when applying damage using Ballistic damage.
+- When performing migration, invalid tokens were created on scenes on to top left corner.
+
 ## 0.8.7 [2021-10-13]
 ### Added
 - Link to system's wiki when hovering AGE Roller icon.
