@@ -1,3 +1,8 @@
+## 0.8.15 [2021-11-19]
+### Fixed
+- Rules to apply damage reviewed for the different Modern AGE game modes.
+- Better compatiblity with Dice so Nice (stunt die now has pins or number depending on user choice).
+
 ## 0.8.14 [2021-11-14]
 ### Fixed
 - Copying Effects from "The Expanse" resulted in no effect being copied.
