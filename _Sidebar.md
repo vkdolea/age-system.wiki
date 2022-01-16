@@ -3,6 +3,7 @@
 <a href="https://github.com/vkdolea/age-system/wiki/Rolling-Dice">Rolling Dice</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Chat-Commands">Chat Commands</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Modifiers">Modifiers</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/Variables">Variables</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/AGE-Macros">Macros</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/AGE-Tracker">AGE Tracker</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Injury-bar">Injury Bar</a><br>
