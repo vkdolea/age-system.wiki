@@ -12,7 +12,7 @@ Open the Conditions Workshop (GMs only)
 This function will open Apply Damage to deal `XX` damage points in all selected tokens. Replace `XX` by a number with the amount of damaged to be dealt.
 
 ### `/age heal XX`
-Heal `XX` Health/Fortune/Marks on selected tokens. Replace `XX` but a number.
+Heal `XX` Health/Fortune/Marks on selected tokens. Replace `XX` by a number.
 
 ### `/age injure XX` or `/age inj XX`
 Apply a Injury of written type to the selected token. You will only see effect if Injury (alternate damage) is used. Replace `XX` by `light`, `serious` or `severe`.
