@@ -1,4 +1,4 @@
-`Damage formulas` and a few `Modifiers` can target Item owner's Abilities or level. The following list have all possible formula attributes:
+`Damage formulas` and a few `Modifiers` can add Item owner's Abilities or level. The following list have all possible formula attributes:
 - `@acc` (Accuracy ability value)
 - `@comm` (Communication ability value)
 - `@cons` (Constitution ability value)
