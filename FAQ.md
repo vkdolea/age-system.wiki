@@ -13,15 +13,15 @@ Each [FoundryVTT system](https://foundryvtt.com/packages/systems) has some speci
 <b>Use Fatigue:</b> No (it will be tracked in the conditions)<br>
 <b>Use Power Points:</b> No<br>
 <b>Select Primary Abilities:</b> No<br>
-<b>Select Game Mode:</b> set to None<br>
-<b>Select Health Tracker:</b> select Fortune (automation to spend Fortune to change dice face is not implemented)<br>
-<b>Wealth System in Use:</b> select Income<br>
-<b>Ability Settings:</b> use Core AGE<br>
+<b>Select Game Mode:</b> None<br>
+<b>Select Health Tracker:</b> Fortune (automation to spend Fortune to change dice face is not implemented)<br>
+<b>Wealth System in Use:</b> Income<br>
+<b>Ability Settings:</b> Core AGE<br>
 <b>Select client side color scheme:</b> your call<br>
-<b>Occupation Options:</b> I think the correct is "Profession", but this change is cosmetic only<br>
-<b>Ancestry Options:</b> select Origin<br>
+<b>Occupation Options:</b> Profession<br>
+<b>Ancestry Options:</b> Origin<br>
 <b>Weapon Groups:</b> leave this field empty<br>
-<b>Use Complication or Churn:</b> select Churn<br>
+<b>Use Complication or Churn:</b> Churn<br>
 <b>Use Serendipity: </b> No<br>
 <b>Select Compendium with Focus:</b> your call<br>
 </blockquote>
