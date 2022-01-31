@@ -1,10 +1,10 @@
 Each FoundryVTT has some specific characteristics that may be very logical for the system developer... But very weird for the end user point of view. So this FAQ try to address these questions and bring common understanding on how this AGE System implementation tics.
 
 ### 1. I can not create Focus, Weapons, Talents, Powers, etc. on character sheet. Is the system broken?
-No, it is not! The concept here is to create items on Item Directory and them drag and drop on character sheet. If you want to pass the same item to another character, you can drag and drop from Item Directory or you can drag and drop from _another_ character sheet. [Here is a link](https://foundryvtt.com/article/items/) for FoundryVTT knowledge base detailing Item creation.
+>No, it is not! The concept here is to create items on Item Directory and them drag and drop on character sheet. If you want to pass the same item to another character, you can drag and drop from Item Directory or you can drag and drop from _another_ character sheet. [Here is a link](https://foundryvtt.com/article/items/) for FoundryVTT knowledge base detailing Item creation.
 
 ### 2. What is the recommended configuration to play _The Expanse_?
-Lots of customization is possible using AGE System (unofficial), which may cause some confusion when configuring `System Settings`, and the most recurring doubt is about _The Expanse_. Here is a list with the recommended settings for this game.
+>Lots of customization is possible using AGE System (unofficial), which may cause some confusion when configuring `System Settings`, and the most recurring doubt is about _The Expanse_. Here is a list with the recommended settings for this game.
 <details>
 <blockquote>
 <b>Health System:</b> The Expanse<br>
