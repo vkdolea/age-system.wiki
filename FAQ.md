@@ -6,6 +6,7 @@ No, it is not! The concept here is to create items on Item Directory and them dr
 ### 2. What is the recommended configuration to play _The Expanse_?
 Lots of customization is possible using AGE System (unofficial), which may cause some confusion when configuring `System Settings`, and the most recurring doubt is about _The Expanse_. Here is a list with the recommended settings for this game.
 <details>
+<blockquote>
 <b>Health System:</b> The Expanse<br>
 <b>Initiative Focus:</b> this type the name of focus used to roll Initiative<br>
 <b>Use Impact and Ballistic Armor:</b> No<br>
@@ -23,4 +24,5 @@ Lots of customization is possible using AGE System (unofficial), which may cause
 <b>Use Complication or Churn:</b> select Churn<br>
 <b>Use Serendipity: </b> No<br>
 <b>Select Compendium with Focus:</b> your call<br>
+</blockquote>
 </details>
