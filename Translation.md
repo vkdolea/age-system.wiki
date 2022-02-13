@@ -1,3 +1,3 @@
-You can help translation by visiting our [gitLocalize repo](https://gitlocalize.com/repo/7109) and translating one of the files.
+You can help translation by visiting our [gitLocalize repo](https://gitlocalize.com/repo/7109) and start with one of the files.
 
 If you are having problems acessing the filter from this page, access the console from your browser (hitting `F12`, `CTRL + SHIFT + E` or `CRTL + SHIFT + E` depending on the web browser you are using), type the line `document.querySelector("#segment-filters").classList.toggle("hidden")` and press `Enter`.
