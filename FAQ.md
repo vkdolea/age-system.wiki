@@ -4,7 +4,7 @@ Each [FoundryVTT system](https://foundryvtt.com/packages/systems) has some speci
 >No, it is not! The concept here is to create items on Item Directory and then drag and drop them on character sheet. If you want to pass the same item to another character, you can drag and drop from Item Directory or you can drag and drop from _another_ character sheet. [Here is a link](https://foundryvtt.com/article/items/) for FoundryVTT knowledge base detailing Item creation.
 
 ### 2. What is the recommended configuration to play _The Expanse_?
->Lots of customization is possible using AGE System (unofficial), which may cause some confusion when configuring `System Settings`, and the most recurring doubt is about _The Expanse_. Here is a list with the recommended settings for this game.
+>Lots of customization is possible using AGE System (unofficial), which may cause some confusion when configuring `System Settings`, and the most recurring doubt is about _The Expanse_. You can go to `Game Settings` and select `Quick AGE Settings` to select your game's setting - it will automatically change all necessary `Advanced AGE Settings`. Here is a example list with the `Advance AGE Settings` for _The Expanse_.
 <details>
 <blockquote>
 <b>Health System:</b> The Expanse<br>
