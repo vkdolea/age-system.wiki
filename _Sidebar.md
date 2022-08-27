@@ -1,5 +1,6 @@
 <a href="https://github.com/vkdolea/age-system/wiki/Home">Home</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Rolling-Dice">Rolling Dice</a><br>
+<a href="https://github.com/vkdolea/age-system/wiki/AGE-Importer">AGE Importer</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Chat-Commands">Chat Commands</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Modifiers">Modifiers</a><br>
 <a href="https://github.com/vkdolea/age-system/wiki/Variables">Variables</a><br>
