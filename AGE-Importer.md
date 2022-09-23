@@ -1,12 +1,15 @@
-_**Disclaimer**: this function is only available when running FoundryVTT in English._
-
 When hovering the AGE Roller you can select **AGE Importer** to copy and paste NPC statistics blocks from AGE book and import it as a full Character with Items on `AGE System (unofficial)`.
 
 Stats blocks are supported in this tool are the ones presente on the following Game Settings:  
 - **The Expanse**  
 - **Modern AGE** (Major NPC and Minor NPC)  
+- **Fantasy AGE**  
+- **Dragon AGE**  
 
 When pasting the stat block on text area, please ensure the following requirements are fulfilled, otherwise character generation will not work. Valid stat block examples in the end of this page.  
+
+## Pro Tip
+When importing character statistics, ensure FoundryVTT *Language* Core Setting matches source material. Matching language is a key element for successfully import data to FoundryVTT.
 
 ## Requirements
 1. Select on the right panel the correct Game Setting which the game block belongs to.
@@ -17,7 +20,8 @@ When pasting the stat block on text area, please ensure the following requiremen
 
 If character generation is returning an error, please ensure the stat block in use the same structure of the following example.  
 
-## Modern AGE (Major NPC) valid stat block
+## Modern AGE (Major NPC) / Fantasy AGE / Dragon AGE valid stat block
+*Note: Dragon AGE has different Abilities*
 
 > Nameless Major NPC  
 > **Abilities (Focuses)**  
