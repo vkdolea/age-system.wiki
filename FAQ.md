@@ -5,8 +5,8 @@ Each [FoundryVTT system](https://foundryvtt.com/packages/systems) has some speci
 
 ### 2. What is the recommended configuration to play _The Expanse_?
 >Lots of customization is possible using AGE System (unofficial), which may cause some confusion when configuring `System Settings`, and the most recurring doubt is about _The Expanse_. You can go to `Game Settings` and select `Quick AGE Settings` to select your game's setting - it will automatically change all necessary `Advanced AGE Settings`. Here is a example list with the `Advance AGE Settings` for _The Expanse_.
-<details>
-<blockquote>
+><details>
+><blockquote>
 <b>Health System:</b> The Expanse<br>
 <b>Initiative Focus:</b> this type the name of focus used to roll Initiative<br>
 <b>Use Impact and Ballistic Armor:</b> No<br>
