@@ -8,7 +8,7 @@ Talents, General Equipment, Powers & Arcana and Weapons item types have a **Modi
 | All-Out Attack | Bonus to damage caused by All-Out Attack | Complete roll formula |
 | Armor Strain | Extra Power/Spell/Magic Points necessary to cast a spell when wearing the item bearing this mod | Roll formula without dice terms |
 | Armor (Ballistic)  | Mod adding to Ballistic armor | Roll formula without dice terms |
-| Armor  (Impact) | Adds to Impact Armor. *When Ballistic armor is not used, Impact Armor is the mod to use to add into Armor.*  | Roll formula without dice terms |
+| Armor  (Impact) | Adds to Impact Armor.<br>*When Ballistic armor is not used, Impact Armor is the mod to use to add into Armor.*  | Roll formula without dice terms |
 | Attack Bonus | Adds to attack rolls | Roll formula without dice terms |
 | Damage (this item) | Extra damage when using damage roll for a particular item (useful only for Weapon and Power & Arcana) | Complete roll formula. |
 | Damage (all) | Extra damage to all types of damage rolls. | Complete roll formula. |
