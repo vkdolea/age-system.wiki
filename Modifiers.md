@@ -2,7 +2,7 @@ Talents, General Equipment, Powers & Arcana and Weapons item types have a **Modi
 
 | Modifier | Description | Input |
 |--|--|--|
-| Ability Names | These applay bonuses to the specific Ability | Numbers only |
+| Ability Names | Add bonuses to the specific Ability | Numbers only |
 | Ability Names (test only) | Applied only to Ability tests (no impact on damage/derived calculation) | Numbers only |
 | Aim | Extra bonus added to attack rolls when Aim maneuver is used, besides the standard value | Roll formula without dice terms |
 | All-Out Attack | Bonus to damage caused by All-Out Attack | Complete roll formula |
